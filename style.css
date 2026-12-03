@@ -69,3 +69,4 @@ footer{text-align:center;color:var(--mut);padding:30px;font-size:13px;border-top
 .vx{position:absolute;top:10px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer;touch-action:manipulation}
 .vx:hover{background:var(--ac)}
 body.vopen{overflow:hidden}
+.yt1{background:#000 url(https://i.ytimg.com/vi/rIvEvGVFriY/hqdefault.jpg) center/auto 135% no-repeat}
