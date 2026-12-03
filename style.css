@@ -1,4 +1,4 @@
-[5:17 pm, 03/12/2026] Instinct: :root{--card:rgba(255,255,255,.04);--bg:#0d0d10;--fg:#f4f1ea;--mut:#9a9aa3;--ac:#ff5a36;--line:#26262c;--nav:rgba(13,13,16,.85);--body:#d6d3cb;--stroke:#55555d}
+:root{--card:rgba(255,255,255,.04);--bg:#0d0d10;--fg:#f4f1ea;--mut:#9a9aa3;--ac:#ff5a36;--line:#26262c;--nav:rgba(13,13,16,.85);--body:#d6d3cb;--stroke:#55555d}
 [data-theme=light]{--card:#fff;--bg:#faf8f4;--fg:#15151a;--mut:#62626b;--line:#dcd8cf;--nav:rgba(250,248,244,.88);--body:#33333a;--stroke:#b9b5aa}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
@@ -42,7 +42,7 @@ h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;margin-bottom:28px}
 .cols{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:56px;align-items:center}.photo{margin:8px}
 .about p{font-size:19px;color:var(--body)}
 .tools{margin-top:24px;list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;direction:ltr}
-[5:17 pm, 03/12/2026] Instinct: .tools li{border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+.tools li{border:1px solid var(--line);border-radius:12px;padding:10px 16px}
 .contact{text-align:center;border-top:1px solid var(--line)}
 .contact p{color:var(--mut)}
 .big{display:inline-block;margin:18px 0;font-size:clamp(20px,4.5vw,40px);font-weight:700;color:var(--ac);word-break:break-all;direction:ltr}
