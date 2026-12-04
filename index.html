@@ -1,10 +1,88 @@
+<!-- index.html 1/7 -->
 <!doctype html>
 <html lang="en" dir="ltr" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Taha Refaat | Motion Designer & Video Editor</title>
 <meta name="description" content="Motion graphics designer and video editor. Ads, social video, logo animation and Reels.">
 <meta name="color-scheme" content="dark light">
 <script>try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=(t==="light"||t==="dark")?t:"dark"}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=12"></head><body>
+<style>
+:root{--card:rgba(255,255,255,.04);--bg:#0d0d10;--fg:#f4f1ea;--mut:#9a9aa3;--ac:#ff5a36;--line:#26262c;--nav:rgba(13,13,16,.85);--body:#d6d3cb;--stroke:#55555d}
+[data-theme=light]{--card:#fff;--bg:#faf8f4;--fg:#15151a;--mut:#62626b;--line:#dcd8cf;--nav:rgba(250,248,244,.88);--body:#33333a;--stroke:#b9b5aa}
+html{color-scheme:dark}[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+.nav{flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:var(--nav);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav nav{display:flex;align-items:center;gap:20px}
+.logo{font-weight:800;font-size:22px}.logo span{color:var(--ac)}
+nav a{color:var(--mut);font-size:15px}nav a:hover{color:var(--fg)}
+.tg{position:relative;z-index:6;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:1px solid var(--line);color:var(--fg);border-radius:99px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+.tg:hover{border-color:var(--ac)}
+section{padding:80px 5vw;max-width:1200px;margin:auto}
+.hero{padding-top:90px;max-width:none;overflow:hidden}
+.hero>*:not(.ticker){max-width:1200px;margin-left:auto;margin-right:auto}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero-photo{justify-self:center;align-self:center;width:100%;max-width:420px}
+.hero-photo img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 16px rgba(0,0,0,.22));-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.tag{color:var(--ac);font-weight:800;font-size:clamp(15px,2.2vw,26px);line-height:1.2;letter-spacing:.02em;margin-bottom:16px}
+[dir=rtl] .tag{letter-spacing:0;line-height:1.4}
+h1{font-size:clamp(28px,3.6vw,54px);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+[dir=rtl] h1{letter-spacing:0;line-height:1.25}
+h1 em{font-style:normal;color:var(--ac)}
+.lead{color:var(--mut);max-width:560px;margin-top:24px;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{background:var(--ac);color:#fff;padding:13px 24px;border-radius:99px;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:none;border:1px solid var(--line);color:var(--fg)}
+.ticker{direction:ltr;margin-top:64px;white-space:nowrap;display:flex;width:max-content;animation:tk 25s linear infinite;font-size:28px;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--stroke)}
+@keyframes tk{to{transform:translateX(-50%)}}
+h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;margin-bottom:28px}
+[dir=rtl] h2{letter-spacing:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:none;border:1px solid var(--line);color:var(--mut);padding:8px 16px;border-radius:99px;font:inherit;font-size:14px;cursor:pointer}
+  /* index.html 2/7 */
+.filters button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.card.hide{display:none}
+.thumb{aspect-ratio:16/10;border-radius:14px;position:relative;overflow:hidden;margin-bottom:12px;transition:transform .3s}
+.card:hover .thumb{transform:scale(1.02)}
+.thumb i{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.9)}
+.thumb i:after{content:"";position:absolute;left:21px;top:16px;border-left:18px solid #0d0d10;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.t1{background:linear-gradient(135deg,#ff5a36,#7a1f5c)}.t2{background:linear-gradient(135deg,#2b6cff,#12134a)}.t3{background:linear-gradient(135deg,#ffb938,#c2410c)}
+.t7{background:linear-gradient(135deg,#f43f5e,#1e1b4b)}.t8{background:linear-gradient(135deg,#22d3ee,#6d28d9)}
+.t4{background:linear-gradient(135deg,#13c4a3,#0b3d4f)}.t5{background:linear-gradient(135deg,#a855f7,#3b0764)}.t6{background:linear-gradient(135deg,#ef4444,#450a0a)}
+.card h3{font-size:18px}.card p{color:var(--mut);font-size:14px}
+.note{margin-top:24px;color:var(--mut);font-size:13px}
+.cols{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:56px;align-items:center}.photo{margin:8px}
+.about p{font-size:19px;color:var(--body)}
+.tools{margin-top:24px;list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;direction:ltr}
+.tools li{border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact p{color:var(--mut)}
+.big{display:inline-block;margin:18px 0;font-size:clamp(20px,4.5vw,40px);font-weight:700;color:var(--ac);word-break:break-all;direction:ltr}
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:12px}
+.links a{display:inline-flex;align-items:center;gap:10px;height:52px;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:0 20px 0 9px;color:var(--fg);font-weight:600;font-size:15px;line-height:1;white-space:nowrap;transition:transform .2s}
+.links a:hover{border-color:var(--ac);transform:translateY(-2px)}
+.links .chip{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.links .chip svg{width:18px;height:18px;display:block}
+.photo{position:relative;border-radius:50%;overflow:hidden;aspect-ratio:1;max-width:320px;width:100%;background:radial-gradient(circle at 30% 20%,#ff8a5c,var(--ac) 45%,#7a1f5c);box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--ac),0 24px 60px rgba(255,90,54,.25)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 12%}
+footer{text-align:center;color:var(--mut);padding:30px;font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero-in{grid-template-columns:1fr;gap:28px}.hero-photo{order:-1;max-width:260px;margin:0 auto}.cols{grid-template-columns:1fr;gap:24px}.photo{max-width:260px;margin:8px auto}}
+@media(max-width:700px){section{padding:56px 5vw}.nav nav{gap:10px}nav a{font-size:14px}.tg{padding:4px 9px}.nav{padding:10px 4vw}}
+
+.card[data-video]{cursor:pointer}
+.vm{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:56px 16px 16px}
+.vm[hidden]{display:none}
+.vb{width:100%;max-width:960px;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.vb iframe,.vb video{width:100%;height:100%;border:0;display:block;background:#000}
+.vx{position:absolute;top:10px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer;touch-action:manipulation}
+.vx:hover{background:var(--ac)}
+body.vopen{overflow:hidden}
+  /* index.html 3/7 */
+.thumb[class*=yt]{background-color:#000;background-repeat:no-repeat;background-position:center;background-size:auto 135%}
+.thumb.ytv{background-size:240% auto;background-position:center 25%}
+.vb.short{aspect-ratio:9/16;height:auto;max-width:none;width:min(calc(100vw - 32px),calc(min(85vh,calc(100vh - 80px)) * .5625))}
+</style></head><body>
 <header class="nav"><a class="logo" href="#top">TR<span>.</span></a>
 <nav><a href="#top" data-en="Home" data-ar="الرئيسية">Home</a><a href="#work" data-en="Work" data-ar="أعمالي">Work</a><a href="#about" data-en="About" data-ar="نبذة">About</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
 <button id="lang" class="tg" type="button" aria-label="Language">عربي</button>
@@ -19,25 +97,102 @@
 <section id="work"><h2 data-en="Selected work" data-ar="أعمال مختارة">Selected work</h2>
 <div class="filters" role="group" aria-label="Filter work">
 <button class="on" data-f="all" data-en="All" data-ar="الكل">All</button><button data-f="promo" data-en="Promo" data-ar="إعلانات">Promo</button><button data-f="logo" data-en="Logo animation" data-ar="أنيميشن لوجو">Logo animation</button><button data-f="reels" data-en="Reels" data-ar="ريلز">Reels</button><button data-f="motion" data-en="Motion graphics" data-ar="موشن جرافيك">Motion graphics</button><button data-f="ai" data-en="AI videos" data-ar="فيديوهات AI">AI videos</button></div>
-<div class="grid">
-<a class="card" data-c="promo" href="#"><div class="thumb t1"><i></i></div><h3 data-en="Promo ad 01" data-ar="إعلان ترويجي ١">Promo ad 01</h3><p data-en="Promo · Kaffo Media" data-ar="إعلان · كافو ميديا">Promo · Kaffo Media</p></a>
-<a class="card" data-c="reels" href="#"><div class="thumb t2"><i></i></div><h3 data-en="Reel 01" data-ar="ريل ١">Reel 01</h3><p data-en="Reels · Social" data-ar="ريلز · سوشيال ميديا">Reels · Social</p></a>
-<a class="card" data-c="logo" href="#"><div class="thumb t3"><i></i></div><h3 data-en="Logo animation 01" data-ar="أنيميشن لوجو ١">Logo animation 01</h3><p data-en="Logo animation" data-ar="أنيميشن لوجو">Logo animation</p></a>
-<a class="card" data-c="promo" href="#"><div class="thumb t4"><i></i></div><h3 data-en="Promo ad 02" data-ar="إعلان ترويجي ٢">Promo ad 02</h3><p data-en="Promo · Freelance" data-ar="إعلان · فريلانس">Promo · Freelance</p></a>
-<a class="card" data-c="reels" href="#"><div class="thumb t5"><i></i></div><h3 data-en="Reel 02" data-ar="ريل ٢">Reel 02</h3><p data-en="Reels · Social" data-ar="ريلز · سوشيال ميديا">Reels · Social</p></a>
-<a class="card" data-c="logo" href="#"><div class="thumb t6"><i></i></div><h3 data-en="Logo animation 02" data-ar="أنيميشن لوجو ٢">Logo animation 02</h3><p data-en="Logo animation" data-ar="أنيميشن لوجو">Logo animation</p></a>
-<a class="card" data-c="motion" href="#" data-video="https://youtu.be/rIvEvGVFriY"><div class="thumb t7 yt1"><i></i></div><h3 data-en="Bayd Al Gezira" data-ar="بيض الجزيرة">Bayd Al Gezira</h3><p data-en="Motion graphics" data-ar="موشن جرافيك">Motion graphics</p></a>
-<a class="card" data-c="ai" href="#"><div class="thumb t8"><i></i></div><h3 data-en="AI video 01" data-ar="فيديو AI ١">AI video 01</h3><p data-en="AI videos" data-ar="فيديوهات AI">AI videos</p></a>
-</div>
-<p class="note" data-en="Sample tiles. Each one will play a real project once you send the videos." data-ar="هذه نماذج مؤقتة. كل مربع سيعرض مشروعًا حقيقيًا عند إضافة الفيديوهات.">Sample tiles. Each one will play a real project once you send the videos.</p>
+<div class="grid" id="grid"></div>
 </section>
 <section id="about" class="about"><h2 data-en="About" data-ar="نبذة عني">About</h2>
+<!-- index.html 4/7 -->
 <div class="cols"><div class="photo"><img src="taha.png" alt="Taha Refaat, motion designer and video editor" data-en-alt="Taha Refaat, motion designer and video editor" data-ar-alt="طه رفعت، مصمم موشن جرافيك ومونتير فيديو" width="400" height="500"></div><div><p data-en="I'm Taha, a motion graphics designer and video editor based in Egypt. I worked at Kaffo Media, a Saudi advertising company, producing motion graphics and edited ads. I also take freelance work: promo videos, logo animation and Reels." data-ar="أنا طه، مصمم موشن جرافيك ومونتير فيديو من مصر. اشتغلت في كافو ميديا، شركة إعلانات سعودية، وعملت موشن جرافيك ومونتاج إعلانات. وبقبل شغل فريلانس: فيديوهات ترويجية، أنيميشن لوجو وريلز.">I'm Taha, a motion graphics designer and video editor based in Egypt. I worked at Kaffo Media, a Saudi advertising company, producing motion graphics and edited ads. I also take freelance work: promo videos, logo animation and Reels.</p>
 <ul class="tools"><li>After Effects</li><li>Premiere Pro</li><li>Illustrator</li><li>Photoshop</li></ul></div></div></section>
 <section id="contact" class="contact"><h2 data-en="Let's work together" data-ar="خلينا نشتغل سوا">Let's work together</h2>
 <p data-en="Open to remote and Cairo-based roles, and freelance projects." data-ar="متاح لوظائف عن بعد وفي القاهرة، ولمشاريع الفريلانس.">Open to remote and Cairo-based roles, and freelance projects.</p>
+<!-- index.html 5/7 -->
 <p class="links"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=taharefaatmotion7@gmail.com" target="_blank" rel="noopener"><span class="chip" style="background:#ff5a36"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="lbl">Email</span></a><a href="https://wa.me/201006409718" target="_blank" rel="noopener"><span class="chip" style="background:#25D366"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9.2 8.6c.3 2.8 2.9 5.4 5.8 5.8l1.1-1.3-1.9-.9-.8.7c-1-.4-1.9-1.3-2.3-2.3l.7-.8-.9-1.9z" fill="#fff"/></svg></span><span class="lbl">WhatsApp</span></a><a href="https://www.facebook.com/share/18yzdRCfwd/" target="_blank" rel="noopener"><span class="chip" style="background:#1877F2"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8h2.5V5H14c-2 0-3.5 1.5-3.5 3.5V10H8v3h2.5v7h3v-7H16l.5-3h-3V8.5c0-.3.2-.5.5-.5z" fill="#fff"/></svg></span><span class="lbl">Facebook</span></a><a href="https://www.instagram.com/taha.refaat.motion" target="_blank" rel="noopener"><span class="chip" style="background:linear-gradient(45deg,#F9A03F,#E4405F 55%,#B02FC4)"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.2" fill="#fff"/></svg></span><span class="lbl">Instagram</span></a><a href="https://www.linkedin.com/in/taha-refaat-869433277" target="_blank" rel="noopener"><span class="chip" style="background:#0A66C2"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="9.5" width="3.2" height="10" fill="#fff"/><circle cx="5.6" cy="5.8" r="1.9" fill="#fff"/><path d="M10 9.5h3v1.4c.5-.9 1.6-1.6 3.1-1.6 3 0 3.9 1.9 3.9 4.6v5.6h-3.2v-5c0-1.3-.3-2.3-1.6-2.3s-2 .9-2 2.3v5H10z" fill="#fff"/></svg></span><span class="lbl">LinkedIn</span></a><a href="https://www.behance.net/taharefaat1" target="_blank" rel="noopener"><span class="chip" style="background:#1769FF"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h5.4a2.9 2.9 0 0 1 .9 5.6A3.3 3.3 0 0 1 8.6 18H3zM5.8 8.4v2.3h2.2a1.15 1.15 0 0 0 0-2.3zM5.8 12.9v2.7h2.6a1.35 1.35 0 0 0 0-2.7z" fill="#fff" fill-rule="evenodd"/><path d="M14 7h6" stroke="#fff" stroke-width="1.8" fill="none"/><path d="M20.6 14.6h-5.8a2.8 2.8 0 1 0 .3 1.6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span><span class="lbl">Behance</span></a></p></section>
 </main>
 <footer>© <span id="y"></span> Taha Refaat</footer>
 <div id="vm" class="vm" role="dialog" aria-modal="true" hidden><button id="vx" class="vx" type="button" aria-label="Close">×</button><div id="vb" class="vb"></div></div>
-<script src="main.js?v=12" defer></script></body></html>
+<script>
+// HOW TO ADD A VIDEO: copy the line below, paste it as a new line before the closing ];  then change the 4 parts.
+// id = the 11 characters after youtu.be/ or after shorts/ ; cat = promo, logo, reels, motion or ai ; vertical = true for Shorts (9:16), false for normal videos.
+// { id: "YOUTUBE_ID", en: "English title", ar: "العنوان بالعربي", cat: "reels", vertical: true },
+window.VIDEOS = [
+  { id: "rIvEvGVFriY", en: "Bayd Al Gezira", ar: "بيض الجزيرة", cat: "motion", vertical: false },
+  { id: "Vvvcq3oo-pI", en: "Google logo", ar: "Google logo", cat: "logo", vertical: false },
+  // index.html 6/7
+  { id: "7QvO8klIuYk", en: "Slack", ar: "Slack", cat: "logo", vertical: false },
+  { id: "fUCUOe7RZSg", en: "Yahoo logo", ar: "Yahoo logo", cat: "logo", vertical: false },
+  { id: "BFpp0_0Xu8c", en: "Al Maliya Club logo", ar: "نادي المالية لوجو", cat: "logo", vertical: false },
+  { id: "Ieb2NvE8m3c", en: "A moment of refusal that protects a lifetime", ar: "لحظة رفض..تحمي عمراً كاملاً", cat: "ai", vertical: false },
+  { id: "JZO0iHKLM6Y", en: "Someone looks up to you", ar: "هناك من يراك قدوة", cat: "ai", vertical: false },
+  { id: "6Obqx-hxYmo", en: "Wiqaya intro", ar: "وقاية انترو", cat: "promo", vertical: false },
+  { id: "zup-9i_rnnE", en: "Dr Mohy", ar: "Dr Mohy", cat: "reels", vertical: true },
+  { id: "_h84oKwGRjE", en: "The magic pill", ar: "الحبة السحرية", cat: "reels", vertical: true },
+];
+
+const d=document.documentElement;
+const $=(s)=>document.querySelectorAll(s);
+var CATS={promo:['Promo','\u0625\u0639\u0644\u0627\u0646\u0627\u062A'],logo:['Logo animation','\u0623\u0646\u064A\u0645\u064A\u0634\u0646 \u0644\u0648\u062C\u0648'],reels:['Reels','\u0631\u064A\u0644\u0632'],motion:['Motion graphics','\u0645\u0648\u0634\u0646 \u062C\u0631\u0627\u0641\u064A\u0643'],ai:['AI videos','\u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A AI']};
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+try{
+var g=document.getElementById('grid'),vs=window.VIDEOS||[];
+g.innerHTML=vs.map(function(v){
+var k=CATS[v.cat]||[v.cat,v.cat],u=(v.vertical?'https://www.youtube.com/shorts/':'https://youtu.be/')+v.id;
+return '<a class="card" data-c="'+esc(v.cat)+'" href="#" data-video="'+u+'"><div class="thumb yt'+(v.vertical?' ytv':'')+'" style="background-image:url(https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg)"><i></i></div><h3 data-en="'+esc(v.en)+'" data-ar="'+esc(v.ar)+'">'+esc(v.en)+'</h3><p data-en="'+k[0]+'" data-ar="'+k[1]+'">'+k[0]+'</p></a>'}).join('')
+}catch(e){}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function setTheme(t){
+if(t!=='light')t='dark';
+d.dataset.theme=t;
+var b=document.getElementById('theme');if(b)b.textContent=t==='dark'?'\u2600':'\u263E';
+store('theme',t)}
+function setLang(l){
+if(l!=='ar')l='en';
+d.lang=l;d.dir=l==='ar'?'rtl':'ltr';
+$('[data-en]').forEach(function(e){e.innerHTML=e.dataset[l]});
+$('[data-en-alt]').forEach(function(e){e.alt=e.dataset[l+'Alt']});
+var b=document.getElementById('lang');if(b)b.textContent=l==='ar'?'EN':'\u0639\u0631\u0628\u064A';
+document.title=l==='ar'?'\u0637\u0647 \u0631\u0641\u0639\u062A | \u0645\u0635\u0645\u0645 \u0645\u0648\u0634\u0646 \u062C\u0631\u0627\u0641\u064A\u0643 \u0648\u0645\u0648\u0646\u062A\u064A\u0631':'Taha Refaat | Motion Designer & Video Editor';
+store('lang',l)}
+document.addEventListener('click',function(e){
+var t=e.target.closest&&e.target.closest('#theme,#lang');
+if(!t)return;
+if(t.id==='theme')setTheme(d.dataset.theme==='dark'?'light':'dark');
+else setLang(d.lang==='ar'?'en':'ar')});
+try{setTheme(d.dataset.theme==='light'?'light':'dark')}catch(e){}
+try{setLang(store('lang'))}catch(e){}
+try{document.getElementById('y').textContent=new Date().getFullYear()}catch(e){}
+try{
+var b=$('.filters button'),c=$('.card');
+b.forEach(function(x){x.addEventListener('click',function(){
+b.forEach(function(y){y.classList.toggle('on',y===x)});
+c.forEach(function(k){k.classList.toggle('hide',x.dataset.f!=='all'&&k.dataset.c!==x.dataset.f)})})});
+c.forEach(function(k){k.addEventListener('click',function(e){e.preventDefault()})})
+}catch(e){}
+
+try{
+var vm=document.getElementById('vm'),vb=document.getElementById('vb'),vx=document.getElementById('vx'),lastF=null;
+function vsrc(u){
+var m=u.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/);
+  // index.html 7/7
+if(m)return{sh:/shorts\//.test(u),t:'f',s:'https://www.youtube.com/embed/'+m[1]+'?autoplay=1&rel=0&playsinline=1'};
+m=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+if(m)return{t:'f',s:'https://player.vimeo.com/video/'+m[1]+'?autoplay=1'};
+if(/\.(mp4|webm|mov|m4v)(\?.*)?$/i.test(u))return{t:'v',s:u};
+return null}
+function vopen(u){
+var v=vsrc(u);if(!v)return false;
+vb.innerHTML='';vb.className=v.sh?'vb short':'vb';
+var el;
+if(v.t==='f'){el=document.createElement('iframe');el.src=v.s;el.allow='autoplay; fullscreen; picture-in-picture';el.allowFullscreen=true;el.referrerPolicy='strict-origin-when-cross-origin';el.title='Video'}
+else{el=document.createElement('video');el.src=v.s;el.controls=true;el.autoplay=true;el.playsInline=true}
+vb.appendChild(el);vm.hidden=false;document.body.classList.add('vopen');lastF=document.activeElement;vx.focus();return true}
+function vclose(){
+if(vm.hidden)return;
+vb.innerHTML='';vb.className='vb';vm.hidden=true;document.body.classList.remove('vopen');
+if(lastF&&lastF.focus)try{lastF.focus()}catch(e){}}
+$('.card').forEach(function(k){k.addEventListener('click',function(e){
+e.preventDefault();var u=k.dataset.video;if(u)vopen(u.trim())})});
+vx.addEventListener('click',vclose);
+vm.addEventListener('click',function(e){if(e.target===vm)vclose()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')vclose()})
+}catch(e){}
+</script></body></html>
